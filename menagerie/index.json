@@ -1,0 +1,20 @@
+[
+  {
+    "tag": "fork-3",
+    "meadow": "fork-3",
+    "sha256": "e3454584ad1f587c743b2ab61d552a142bc46d071549f974428265ceec8e904a",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "fork-2",
+    "meadow": "fork-2",
+    "sha256": "4317b2186434fd6cd81e7e5efa89d4eff3535aecb75b88e1d850b1d02b61f816",
+    "date": "2026-12-18"
+  },
+  {
+    "tag": "fork-1",
+    "meadow": "fork-2",
+    "sha256": "4663955c0e1be9d26f7e4b765c2ad223a3bf0d717cfff19ecf347d8206be484e",
+    "date": "2026-12-18"
+  }
+]
