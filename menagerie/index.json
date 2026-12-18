@@ -1,5 +1,11 @@
 [
   {
+    "tag": "fork-4",
+    "meadow": "fork-3",
+    "sha256": "0787fc552b5f2320035ee6d0a49eb4d4b74ec7b9ae95bed08df4fdf3e2d1f02a",
+    "date": "2026-12-18"
+  },
+  {
     "tag": "fork-3",
     "meadow": "fork-3",
     "sha256": "e3454584ad1f587c743b2ab61d552a142bc46d071549f974428265ceec8e904a",
