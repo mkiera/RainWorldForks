@@ -1,0 +1,10 @@
+[
+  {
+    "key": "menagerie",
+    "name": "Meadow Menagerie",
+    "folder": "meadow-menagerie",
+    "id": "yuzuwitch.meadowmenagerie",
+    "dll": "StoryMenagerie.dll",
+    "needs_meadow": true
+  }
+]
