@@ -1,5 +1,12 @@
 [
   {
+    "tag": "fork-9",
+    "meadow": "fork-8",
+    "commit": "654dd973affb3d1810edc41f7ab0886d5c655159",
+    "sha256": "0e5a33f5d8a533229c727e9a3d016b54b21ec0d7519a64a14b60c3c0f0fc1364",
+    "date": "2026-12-19"
+  },
+  {
     "tag": "fork-8",
     "meadow": "fork-7",
     "commit": "ee90e45ab912c504163c0fc4112a320c54dc758c",
