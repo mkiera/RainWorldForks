@@ -2,24 +2,28 @@
   {
     "tag": "fork-4",
     "meadow": "fork-3",
+    "commit": "4188234a63f3d3b4863cc0e72832013936f185d6",
     "sha256": "0787fc552b5f2320035ee6d0a49eb4d4b74ec7b9ae95bed08df4fdf3e2d1f02a",
     "date": "2026-12-18"
   },
   {
     "tag": "fork-3",
     "meadow": "fork-3",
+    "commit": "ee497ed0604b949b265755c0fc19cea238406cad",
     "sha256": "e3454584ad1f587c743b2ab61d552a142bc46d071549f974428265ceec8e904a",
     "date": "2026-12-18"
   },
   {
     "tag": "fork-2",
     "meadow": "fork-2",
+    "commit": "5f67e3cb2ef26d0cb2c03669aec7d2340164f146",
     "sha256": "4317b2186434fd6cd81e7e5efa89d4eff3535aecb75b88e1d850b1d02b61f816",
     "date": "2026-12-18"
   },
   {
     "tag": "fork-1",
     "meadow": "fork-2",
+    "commit": "955dc37e7612ed2ef2f7084b4f586e3109dfdb89",
     "sha256": "4663955c0e1be9d26f7e4b765c2ad223a3bf0d717cfff19ecf347d8206be484e",
     "date": "2026-12-18"
   }
